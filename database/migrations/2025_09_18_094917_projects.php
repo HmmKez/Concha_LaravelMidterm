@@ -11,10 +11,11 @@ return new class extends Migration
      */
     public function up(): void
     {
-   Schema::create('tags', function (Blueprint $table) {
+        Schema::create('projects', function (Blueprint $table) {
     $table->id(); // Primary key
-    $table->string('name'); // Tag name
-    $table->timestamps();
+    $table->string('proj_name'); // Post title
+    $table->date('deadline');    // Post content
+    $table->timestamps();    // created_at & updated_at
 });
     }
 
@@ -23,6 +24,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('tags');
+        Schema::dropIfExists('projects');
     }
 };

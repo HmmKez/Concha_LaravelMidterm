@@ -11,11 +11,12 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('post_tag', function (Blueprint $table) {
-    // Pivot table for many-to-many
-    $table->foreignId('post_id')->constrained()->onDelete('cascade');
-    $table->foreignId('tag_id')->constrained()->onDelete('cascade');
-    $table->primary(['post_id', 'tag_id']); // Composite key
+        Schema::create('departments', function (Blueprint $table) {
+        $table->id();
+        $table->foreignId('proj_id')->constrained()->onDelete('cascade'); // Link to posts table
+        $table->string('author');
+        $table->text('body');
+        $table->timestamps();
 });
     }
 
@@ -24,6 +25,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('post_tag');
+        Schema::dropIfExists('departments');
     }
 };

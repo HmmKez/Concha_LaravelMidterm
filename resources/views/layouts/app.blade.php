@@ -14,8 +14,10 @@
             <a class="navbar-brand" href="{{ route('home') }}">MyApp</a>
             <div class="collapse navbar-collapse">
                 <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link" href="{{ route('posts.index') }}">Posts</a></li>
-                    <li class="nav-item"><a class="nav-link" href="{{ route('tags.index') }}">Tags</a></li>
+                    <li class="nav-item"><a class="nav-link" href="{{ route('posts.index') }}">Employees</a></li>
+                    <li class="nav-item"><a class="nav-link" href="{{ route('tags.index') }}">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="{{ route('tags.index') }}">Deparments</a></li>
+
                 </ul>
             </div>
         </div>

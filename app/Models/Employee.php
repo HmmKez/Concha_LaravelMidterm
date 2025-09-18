@@ -7,11 +7,11 @@ use Illuminate\Database\Eloquent\Model;
 
 class Tag extends Model
 {
-    protected $fillable = ['name'];
+    protected $fillable = ['name','position'];
 
     // Reverse relationship: Tag belongs to many Posts
-    public function posts()
+    public function projects()
     {
-        return $this->belongsToMany(Post::class);
+        return $this->belongsToMany(Project::class);
     }
 }

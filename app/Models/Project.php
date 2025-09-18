@@ -10,9 +10,9 @@ class post extends Model
     protected $fillable = ['title', 'body']; // Mass assignment
 
     // Many-to-Many: A Post has many Tags
-    public function tags()
+    public function employees()
     {
-        return $this->belongsToMany(Tag::class);
+        return $this->belongsToMany(Employee::class);
     }
 
     // One-to-Many (example, if you add comments later)
